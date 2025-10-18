@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_gravity="center_horizontal">
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/tpppp" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:text="Kiểm Tra Phép Toán Tổng Của Hai Số Tự Nhiên"
+            android:textStyle="bold"
+            android:gravity="center" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Số Hạng Thứ Nhất:"/>
+        <EditText
+            android:id="@+id/edtSo1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:pading="8dp"
+            android:inputType="number"
+            android:importantForaccessibility="no"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Số Hạng Thứ Hai:"/>
+        <EditText
+            android:id="@+id/edtSo2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:pading="8dp"
+            android:inputType="number"
+            android:importantForaccessibility="no"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tong"/>
+
+        <EditText
+            android:id="@+id/edtTong"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:importantForaccessibility="no"
+            android:inputType="number"
+            android:minHeight="48dp"
+            android:pading="8dp" />
+
+        <Button
+            android:id="@+id/btnKiemTra"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kiem Tra"
+            android:layout_marginTop="16dp"
+            android:paddingHorizontal="24dp"
+            android:paddingVertical="12dp"
+            android:layout_gravity="center_horizontal"/>
+    </LinearLayout>
+
+
+</ScrollView>
